@@ -1,0 +1,4 @@
+INCLUDEFOLDERS:= 
+xhb.exe -o"consumo04.c" -m -n -p -q -gc0    -i"c:\xhb\include" -I"c:\xhb\include\w32" consumo04.prg"
+xhb.exe -o"alert.c" -m -n -p -q -gc0    -i"c:\xhb\include" -I"c:\xhb\include\w32" alert.prg"
+xhb.exe -o"TBROWSE.c" -m -n -p -q -gc0    -i"c:\xhb\include" -I"c:\xhb\include\w32" TBROWSE.PRG"

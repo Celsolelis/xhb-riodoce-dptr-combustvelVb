@@ -1,0 +1,3 @@
+
+Type: C >>>xlink.exe -NOEXPOBJ -MAP -FORCE:MULTIPLE -NOIMPLIB -subsystem:windows -LIBPATH:"c:\xhb\lib" -LIBPATH:"c:\xhb\c_lib" -LIBPATH:"c:\xhb\c_lib\win"  "consumo02.obj" "TBROWSE.obj" C:\xHB\lib\WinApi.lib C:\xHB\lib\WVW.lib C:\xHB\lib\prodata.lib wvt.lib wvtg.lib OptG.lib sql.lib ace32.lib libpq.lib libmysql.lib fbclient_ms.lib xhb.lib dbf.lib ntx.lib cdx.lib rmdbfcdx.lib activex.lib crt.lib kernel32.lib user32.lib winspool.lib ole32.lib oleaut32.lib odbc32.lib odbccp32.lib uuid.lib wsock32.lib ws2_32.lib wininet.lib advapi32.lib shlwapi.lib comctl32.lib comdlg32.lib gdi32.lib shell32.lib winmm.lib lz32.lib Netapi32.lib -out:"consumo02.exe"<<<
+

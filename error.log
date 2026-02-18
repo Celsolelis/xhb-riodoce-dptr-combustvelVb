@@ -1,0 +1,13 @@
+[xbuild.prg->MAIN] (644)
+Type: C >>>   OBJECT Unnamed: ERROR IS ERROR
+      :ARGS := {}
+      :DESCRIPTION := "Couldn't build: consumo04.obj"
+      :OPERATION := "TMAKEOBJECT"
+      :SUBCODE :=       1001
+      :SUBSYSTEM := "xBuild"
+      :PROCNAME := "TMAKEOBJECT:REFRESH"
+      :PROCLINE :=       1266
+      :MODULENAME := "tproject.prg"
+      :AASTACK := { { "tproject.prg", "TMAKEOBJECT:REFRESH",       1266 }, { "tproject.prg", "TMAKEOBJECT:CATCHUP",        275 }, { "tproject.prg", "TMAKEPROJECT:CATCHUP",        216 }, { "tproject.prg", "TMAKEPROJECT:MAKE",       2883 }, { "xbuild.prg", "MAIN",        627 } }
+   END OBJECT<<<
+

@@ -1,0 +1,8 @@
+
+Type: C >>>xlink.exe -NOEXPOBJ -MAP -FORCE:MULTIPLE -NOIMPLIB -subsystem:windows -LIBPATH:"c:\xhb\lib" -LIBPATH:"c:\xhb\c_lib" -LIBPATH:"c:\xhb\c_lib\win" -LIBPATH:"L"  "vbarelator.obj" "ppp1.obj" "consumo01.obj" prodata.lib C:\xHB\lib\WinApi.lib C:\xHB\lib\WVT.lib C:\xHB\lib\WVW.lib OptG.lib sql.lib ace32.lib libpq.lib libmysql.lib fbclient_ms.lib xhb.lib dbf.lib ntx.lib cdx.lib rmdbfcdx.lib activex.lib crt.lib kernel32.lib user32.lib winspool.lib ole32.lib oleaut32.lib odbc32.lib odbccp32.lib uuid.lib wsock32.lib ws2_32.lib wininet.lib advapi32.lib shlwapi.lib comctl32.lib comdlg32.lib gdi32.lib shell32.lib winmm.lib lz32.lib Netapi32.lib -out:"vbarelator.exe"<<<
+
+xLINK: error: Unresolved external symbol '_HB_FUN_CONSUMO01'.
+xLINK: fatal error: 1 unresolved external(s).
+
+Type: C >>>Couldn't build: vbarelator.exe<<<
+
